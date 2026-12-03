@@ -1,17 +1,17 @@
 {
   "sources": {
     "aarch64-linux": {
-      "hash": "sha256-iLL/z7UTQ/vcueX8ZvdJPR95ddDab2K/U6IT38iMvBs=",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-linux-arm64-musl.tar.xz"
+      "hash": "sha256-G1w6UgsyCPzSLY1Z08Bm3faCKdWOHNK7UbqUFYfVQPA=",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.2/mise-v2026.12.2-linux-arm64-musl.tar.xz"
     },
     "x86_64-linux": {
-      "hash": "sha256-ktpR/uHI2vfkFpIWcUkwQlylba96a7iiMvQqcfE58xM=",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-linux-x64-musl.tar.xz"
+      "hash": "sha256-EImkHhc+ELsVvDRi5ywceagMY+ykiejXe14Sk7Aahqc=",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.2/mise-v2026.12.2-linux-x64-musl.tar.xz"
     }
   },
   "update": {
     "method": "github",
     "repo": "jdx/mise"
   },
-  "version": "2026.12.0"
+  "version": "2026.12.2"
 }
