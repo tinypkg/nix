@@ -1,17 +1,17 @@
 {
   "sources": {
     "aarch64-linux": {
-      "hash": "sha256-FugQJT0gWbxYdX6fzni+iGSz9vVDaIC6ERPQGPJLlOI=",
-      "url": "https://github.com/ellipse-software/bast/releases/download/v0.12.1/bast_0.12.1_linux_arm64.tar.gz"
+      "hash": "sha256-iuj9/tAz173ENkv937IXplni2RbpBbMcm8/pu8ZCUUc=",
+      "url": "https://github.com/ellipse-software/bast/releases/download/v0.12.2/bast_0.12.2_linux_arm64.tar.gz"
     },
     "x86_64-linux": {
-      "hash": "sha256-oTS5sAFrjqQTAOavW3XOXuxLbgILQs6H3WKQF3a77Kw=",
-      "url": "https://github.com/ellipse-software/bast/releases/download/v0.12.1/bast_0.12.1_linux_amd64.tar.gz"
+      "hash": "sha256-4PTCCab5nP0jQg7/K/o5fNOSRM0Te7EQTa5pHJcdoxY=",
+      "url": "https://github.com/ellipse-software/bast/releases/download/v0.12.2/bast_0.12.2_linux_amd64.tar.gz"
     }
   },
   "update": {
     "method": "github",
     "repo": "ellipse-software/bast"
   },
-  "version": "0.12.1"
+  "version": "0.12.2"
 }
