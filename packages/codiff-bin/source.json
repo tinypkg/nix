@@ -1,13 +1,13 @@
 {
   "sources": {
     "x86_64-linux": {
-      "hash": "sha256-pV19D0UL4OCyQysxRWyz39gVW1Vgy3lweBW0YEZxYKk=",
-      "url": "https://github.com/nkzw-tech/codiff/releases/download/v1.23.0/codiff_1.23.0_amd64.deb"
+      "hash": "sha256-jk4FGYPczjNRko8bO4/1VwE3imMIDmxyW36aj9mcqk8=",
+      "url": "https://github.com/nkzw-tech/codiff/releases/download/v1.23.1/codiff_1.23.1_amd64.deb"
     }
   },
   "update": {
     "method": "github",
     "repo": "nkzw-tech/codiff"
   },
-  "version": "1.23.0"
+  "version": "1.23.1"
 }

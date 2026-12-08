@@ -1,12 +1,12 @@
 {
   "sources": {
     "aarch64-linux": {
-      "hash": "sha256-0Um1Pcta9EyLZZdbxwOzBTlomPyEp/1vgQwvNZAMb5c=",
-      "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.1.2/linux-arm64/ZCode-4.1.2-linux-arm64.deb"
+      "hash": "sha256-c5Z1gJaxt4/PdLa/8R69DjlFOQ2VXMA4zkADTGQK1lY=",
+      "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-arm64/ZCode-4.2.0-linux-arm64.deb"
     },
     "x86_64-linux": {
-      "hash": "sha256-ZJm9jSbqh8qTcrPmj9US8P1R/SEOPu+XmmDlycVcnzQ=",
-      "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.1.2/linux-x64/ZCode-4.1.2-linux-x64.deb"
+      "hash": "sha256-eJxYtatGXuOgiKJ8SaDw6bHuW994hhCi+2RUcGbXWNo=",
+      "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-x64/ZCode-4.2.0-linux-x64.deb"
     }
   },
   "update": {
@@ -14,5 +14,5 @@
     "url": "https://zcode.z.ai/en",
     "versionRegex": "/releases/[0-9]+\\.[0-9]+\\.[0-9]+/"
   },
-  "version": "4.1.2"
+  "version": "4.2.0"
 }

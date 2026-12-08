@@ -1,17 +1,17 @@
 {
   "sources": {
     "aarch64-linux": {
-      "hash": "sha256-6h7mfEyacjg6lfnOG5fRO56n1fHoluFquiwZmbfHf+w=",
-      "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.11.4/cc-switch-cli-linux-arm64-musl.tar.gz"
+      "hash": "sha256-d1FQolFgAhIVsH80G0KYUsvSBx2OvGGWBFdvBDlZPYg=",
+      "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-linux-arm64-musl.tar.gz"
     },
     "x86_64-linux": {
-      "hash": "sha256-AnqMaLHuhRI+3pZr504bCOv7K5niVJ41wbwma6n6MZE=",
-      "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.11.4/cc-switch-cli-linux-x64-musl.tar.gz"
+      "hash": "sha256-iIw1bZ3FfMW9b5uXhbPATJEJcKsHsShGBPFd61Fr0YI=",
+      "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-linux-x64-musl.tar.gz"
     }
   },
   "update": {
     "method": "github",
     "repo": "SaladDay/cc-switch-cli"
   },
-  "version": "5.11.4"
+  "version": "5.12.1"
 }

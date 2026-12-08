@@ -1,13 +1,13 @@
 {
   "sources": {
     "x86_64-linux": {
-      "hash": "sha256-lulUSVAiiPxGFgEyFxln6q7Hd1fW5r29ewNArgEL8VU=",
-      "url": "https://github.com/todbot/Blink1Control2/releases/download/v2.4.1/Blink1Control2-2.4.1-linux-amd64.deb"
+      "hash": "sha256-648bNt/1tBpGStQfvj5fC62ZutTKLpCm4r2u0ThxyYU=",
+      "url": "https://github.com/todbot/Blink1Control2/releases/download/v2.5.0/Blink1Control2-2.5.0-linux-amd64.deb"
     }
   },
   "update": {
     "method": "github",
     "repo": "todbot/Blink1Control2"
   },
-  "version": "2.4.1"
+  "version": "2.5.0"
 }
