@@ -1,17 +1,17 @@
 {
   "sources": {
     "aarch64-linux": {
-      "hash": "sha256-E4/OvRgYLjXwYl3FiDgiCAJPZzpaU5do+SkiJx6hH0Y=",
-      "url": "https://github.com/todbot/blink1-tool/releases/download/v2.6.0/blink1-tool-v2.6.0-linux-aarch64.zip"
+      "hash": "sha256-OpvCJqDz8C+whfmxNJJkHDT9e+idawOnyHg6rqjl7bQ=",
+      "url": "https://github.com/todbot/blink1-tool/releases/download/v2.7.0/blink1-tool-v2.7.0-linux-aarch64.zip"
     },
     "x86_64-linux": {
-      "hash": "sha256-hYoYvWj+Yz/H1TBF6Cfo79zADjV8RA6h83t5WhBJQ14=",
-      "url": "https://github.com/todbot/blink1-tool/releases/download/v2.6.0/blink1-tool-v2.6.0-linux-x86_64.zip"
+      "hash": "sha256-pi9Eq0rlESWuZieTEcYAD59wgaNh8/zl02AbNtr1WUs=",
+      "url": "https://github.com/todbot/blink1-tool/releases/download/v2.7.0/blink1-tool-v2.7.0-linux-x86_64.zip"
     }
   },
   "update": {
     "method": "github",
     "repo": "todbot/blink1-tool"
   },
-  "version": "2.6.0"
+  "version": "2.7.0"
 }

@@ -1,17 +1,17 @@
 {
   "sources": {
     "aarch64-linux": {
-      "hash": "sha256-BPVw3r+o+kscdCobj7YJIjS09/d+W5PzyBPuFErsYQ4=",
-      "url": "https://github.com/todbot/blink1-tool/releases/download/v2.6.0/blink1-tiny-server-v2.6.0-linux-aarch64.zip"
+      "hash": "sha256-9ns81oJloODh3378koWd8Npn1vQrzDjjPojrbg9KKas=",
+      "url": "https://github.com/todbot/blink1-tool/releases/download/v2.7.0/blink1-tiny-server-v2.7.0-linux-aarch64.zip"
     },
     "x86_64-linux": {
-      "hash": "sha256-cvns8X5nPvZctm2QNNhaQP3rT2Yvn8ZrAW1AOSbxO0k=",
-      "url": "https://github.com/todbot/blink1-tool/releases/download/v2.6.0/blink1-tiny-server-v2.6.0-linux-x86_64.zip"
+      "hash": "sha256-sW4Loth/Tc9xq4ucx9Cn91emBqnqY6C9jB+dw646idE=",
+      "url": "https://github.com/todbot/blink1-tool/releases/download/v2.7.0/blink1-tiny-server-v2.7.0-linux-x86_64.zip"
     }
   },
   "update": {
     "method": "github",
     "repo": "todbot/blink1-tool"
   },
-  "version": "2.6.0"
+  "version": "2.7.0"
 }
