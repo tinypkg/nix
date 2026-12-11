@@ -1,13 +1,13 @@
 {
   "sources": {
     "x86_64-linux": {
-      "hash": "sha256-9u0DbQLHQm9Vk6e0hNtJhxphSfHy3qAElea4d4gDerY=",
-      "url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/dbx_0.6.78_amd64.deb"
+      "hash": "sha256-2zUmq/E1c1WisyPDHJ5bDPeW1nkZyaYggO4QYBStnLc=",
+      "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/dbx_0.6.79_amd64.deb"
     }
   },
   "update": {
     "method": "github",
     "repo": "t8y2/dbx"
   },
-  "version": "0.6.78"
+  "version": "0.6.79"
 }

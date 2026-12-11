@@ -1,13 +1,13 @@
 {
   "sources": {
     "x86_64-linux": {
-      "hash": "sha256-uWYR2TPWk0aYgwoZH9TCXhUS9EZ6OgHi4I7I0PtBo8k=",
-      "url": "https://download-mem.nowledge.co/app/0.10.133/x86_64-unknown-linux-gnu.deb"
+      "hash": "sha256-sWLiI74P5/59oUzZZZa92/gonfUb9hZAu/2w2OUWMto=",
+      "url": "https://download-mem.nowledge.co/app/0.10.136/x86_64-unknown-linux-gnu.deb"
     }
   },
   "update": {
     "method": "pypi",
     "project": "nmem-cli"
   },
-  "version": "0.10.133"
+  "version": "0.10.136"
 }
