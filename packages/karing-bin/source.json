@@ -1,13 +1,13 @@
 {
   "sources": {
     "x86_64-linux": {
-      "hash": "sha256-nMSEEhVKMLnWSwduDvd7t+0p6NGROlF5d+XHBuOgzfE=",
-      "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_linux_amd64.deb"
+      "hash": "sha256-/WlQjlN8ViokB8ETFxsgkb0H9IVEw6udkqI9sXlJI1A=",
+      "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_linux_amd64.deb"
     }
   },
   "update": {
     "method": "github",
     "repo": "KaringX/karing"
   },
-  "version": "1.2.26.2934"
+  "version": "1.2.27.3013"
 }
