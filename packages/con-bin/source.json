@@ -1,8 +1,8 @@
 {
   "sources": {
     "x86_64-linux": {
-      "hash": "sha256-CrXq1NYYMwx1aU1l/lCIPMUV0q3UZowOx/A7QVf6cN4=",
-      "url": "https://github.com/nowledge-co/con-terminal/releases/download/v0.1.0-beta.227/con-0.1.0-beta.227-linux-x86_64.tar.gz"
+      "hash": "sha256-+8Jy5xxPhwy1SgGrdYviBY9YOsPx/hpiYB5Hf60nh0k=",
+      "url": "https://github.com/nowledge-co/con-terminal/releases/download/v0.1.0-beta.231/con-0.1.0-beta.231-linux-x86_64.tar.gz"
     }
   },
   "update": {
@@ -10,5 +10,5 @@
     "repo": "nowledge-co/con-terminal",
     "urlVersionTransform": "dot-beta"
   },
-  "version": "0.1.0-beta.227"
+  "version": "0.1.0-beta.231"
 }

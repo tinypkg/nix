@@ -2,18 +2,18 @@
   "sources": {
     "aarch64-linux": {
       "fileName": "llmux",
-      "hash": "sha256-22m6nSUJqU5Bizuvv8Cn3zpYcTGe/PHE/dfPx8tfjYg=",
-      "url": "https://github.com/2lab-ai/llmux/releases/download/v0.2.27/llmux-linux-aarch64"
+      "hash": "sha256-lz5EEQb5j48nVVh9D1zeDRVZI/Ve0oD/Mqqw2epsrCM=",
+      "url": "https://github.com/2lab-ai/llmux/releases/download/v0.2.28/llmux-linux-aarch64"
     },
     "x86_64-linux": {
       "fileName": "llmux",
-      "hash": "sha256-P4HS2f62f0ORgKvOWMFEWxu7l+OoXpZZ8+u76jOFccc=",
-      "url": "https://github.com/2lab-ai/llmux/releases/download/v0.2.27/llmux-linux-x86_64"
+      "hash": "sha256-1QB+UrQGGQ8vZGsQznw7+5vp5Wjk2/idJ37Avh1Wxuc=",
+      "url": "https://github.com/2lab-ai/llmux/releases/download/v0.2.28/llmux-linux-x86_64"
     }
   },
   "update": {
     "method": "github",
     "repo": "2lab-ai/llmux"
   },
-  "version": "0.2.27"
+  "version": "0.2.28"
 }
