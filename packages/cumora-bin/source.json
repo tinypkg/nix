@@ -1,13 +1,13 @@
 {
   "sources": {
     "x86_64-linux": {
-      "hash": "sha256-bjdcubiNcWzz7s6d8d1rGckZupTZLSPCx8WxeGhjc4k=",
-      "url": "https://updates.cumora.ai/cumora_0.18.10_amd64.deb"
+      "hash": "sha256-oX10KqMm61ZjZWTeV4DYUr3vqubagalgDsyLy7S3YoI=",
+      "url": "https://updates.cumora.ai/cumora_0.18.11_amd64.deb"
     }
   },
   "update": {
     "method": "yaml",
     "url": "https://updates.cumora.ai/latest.yml"
   },
-  "version": "0.18.10"
+  "version": "0.18.11"
 }
