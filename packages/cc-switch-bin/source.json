@@ -1,17 +1,17 @@
 {
   "sources": {
     "aarch64-linux": {
-      "hash": "sha256-Urmi2UK5iyDaGayp4UAj5kPbMEBzGTWUMh6HQaNgNaQ=",
-      "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-arm64.deb"
+      "hash": "sha256-wM+d//iQ0JZXpit5RMA8SgKv96mPRPPW2oI05FvXzxg=",
+      "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Linux-arm64.deb"
     },
     "x86_64-linux": {
-      "hash": "sha256-30+g1MsMhAYtU6iY95Os1lijT7mFlQw2w2U+0YgQSXg=",
-      "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.deb"
+      "hash": "sha256-aj4H3M+5+awFICaRvF9Znp8lPauOFrx+DwyvK5e1R4s=",
+      "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Linux-x86_64.deb"
     }
   },
   "update": {
     "method": "github",
     "repo": "farion1231/cc-switch"
   },
-  "version": "4.0.61"
+  "version": "4.0.62"
 }
