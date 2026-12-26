@@ -1,13 +1,13 @@
 {
   "sources": {
     "x86_64-linux": {
-      "hash": "sha256-y3IK0ZaZ6RGg/iM6lwWdvS2Qmli1v4LupauF3I6T/1Y=",
-      "url": "https://github.com/generalaction/emdash/releases/download/v1.2.25/emdash-amd64.deb"
+      "hash": "sha256-NV535RPoq5xiMCzYPj8AOeT3uaUvCCips+4+5yRPURo=",
+      "url": "https://github.com/generalaction/emdash/releases/download/v1.2.26/emdash-amd64.deb"
     }
   },
   "update": {
     "method": "github",
     "repo": "generalaction/emdash"
   },
-  "version": "1.2.25"
+  "version": "1.2.26"
 }
