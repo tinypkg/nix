@@ -1,12 +1,12 @@
 {
   "sources": {
     "aarch64-linux": {
-      "hash": "sha256-EA9JMGo99hm20rtVa/dVXiqJnrHrwrjKwnesIXiRbQE=",
-      "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.3/linux-arm64/ZCode-4.2.3-linux-arm64.deb"
+      "hash": "sha256-wyBkvSu8DGXCwrEADdzL41M4XDkSuJtHINQY9gSYPjw=",
+      "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.4/linux-arm64/ZCode-4.2.4-linux-arm64.deb"
     },
     "x86_64-linux": {
-      "hash": "sha256-HX3RX4Ml1DGwPTqRWRFo13U8nIMit6MzrnANYByozA4=",
-      "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.3/linux-x64/ZCode-4.2.3-linux-x64.deb"
+      "hash": "sha256-gBFEOkEo0mwWJP6J8wcFhTEU2nUtYMHcNsewfN0IZZk=",
+      "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.4/linux-x64/ZCode-4.2.4-linux-x64.deb"
     }
   },
   "update": {
@@ -14,5 +14,5 @@
     "url": "https://zcode.z.ai/en",
     "versionRegex": "/releases/[0-9]+\\.[0-9]+\\.[0-9]+/"
   },
-  "version": "4.2.3"
+  "version": "4.2.4"
 }
