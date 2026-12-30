@@ -1,17 +1,17 @@
 {
   "sources": {
     "aarch64-linux": {
-      "hash": "sha256-zgE3MfpAIMQaXm8MzDa6a/TEMuoQLq3XVzNG4/rFemA=",
-      "url": "https://github.com/edumucelli/docking/releases/download/v2.38.0/docking-2.38.0-linux-aarch64.pkg.tar.xz"
+      "hash": "sha256-QMUw+CYW2J4ZaZD7oIvx9+EUeHi6xWGZCAd2awxUHTg=",
+      "url": "https://github.com/edumucelli/docking/releases/download/v2.39.0/docking-2.39.0-linux-aarch64.pkg.tar.xz"
     },
     "x86_64-linux": {
-      "hash": "sha256-daNjZoz+ts8UxobNnSYR7JtM+fk+72XjdUZMtLCNnPc=",
-      "url": "https://github.com/edumucelli/docking/releases/download/v2.38.0/docking-2.38.0-linux-x86_64.pkg.tar.zst"
+      "hash": "sha256-4GHjiM3mzBqvUO7inOIjT5+M00D+sYaDZUNQwizs+nc=",
+      "url": "https://github.com/edumucelli/docking/releases/download/v2.39.0/docking-2.39.0-linux-x86_64.pkg.tar.zst"
     }
   },
   "update": {
     "method": "github",
     "repo": "edumucelli/docking"
   },
-  "version": "2.38.0"
+  "version": "2.39.0"
 }
